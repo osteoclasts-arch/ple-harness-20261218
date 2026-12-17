@@ -1,0 +1,36 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-17T20:39:15Z",
+  "harness": {
+    "name": "codex-pilot",
+    "model_api": "google-cloud/gemini-3.8-flash",
+    "tree": "48da1b7c18d43801ee17a311bd766c4c2e8c7d8e6b29f8dd393ada6be64ffa61",
+    "files": {
+      ".gitignore": "100644 fda3ba9bfb473fac576abce66431240652b74131",
+      "README.md": "100644 16c622341f5fc78a465dc8027803355fee4c27fd",
+      "requirements.txt": "100644 13ba6dbe5a230d71da63dd42ee49e86f580056dc",
+      "serve.py": "100644 6ff3a26363ece6ed6d7a8ed1b3f2113440e27263",
+      "submission.yaml": "100644 c22d518e4e32ff8a57553fcd4470c5147b1e5f8f",
+      "taskbridge.py": "100644 26cc3d6cf8dbcaed859731ce9a6881f4ca8bfe40"
+    },
+    "commit": "ce43958d98af7b7fce4b2884d62f1d999f46ae70",
+    "dirty": false
+  },
+  "tasks": {
+    "wind-diaphragm-shear": {
+      "run": "agy_wind_first1",
+      "trial": "wind-diaphragm-shear__oYzfN9Z",
+      "ended": "ok",
+      "reward": 0.214286,
+      "tree": "48da1b7c18d43801ee17a311bd766c4c2e8c7d8e6b29f8dd393ada6be64ffa61",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip": "637707fac4025c380fed69bc8c64450dc167df40"
+      },
+      "final_message": "a0aba9318addb41b4e58e43cb96b41ae7694d312",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}
